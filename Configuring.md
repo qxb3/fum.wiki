@@ -112,13 +112,25 @@ Available variables:
 - `$position` - The current position / progress of the music.
 - `$length` - The total length of the music.
 
+Text functions:
+- `get_meta(key: string)` - Get a specific metadata that is not available in the variables above.
+
 ### Functions
 
 Available functions:
 
+- `stop()` - Stops the player.
+- `play()` - Play the music.
+- `pause()` - Pause the music.
 - `prev()` - Back the music.
 - `play_pause()` - Play / Pause the music.
 - `next()` - Skips the music.
+- `shuffle_off()` - Turn off the shuffle.
+- `shuffle_toggle()` - Toggles the shuffle on / off.
+- `shuffle_on()` - Turn on the shuffle.
+- `loop_none()` - Set the loop to none.
+- `loop_track()` - Set the loop to track.
+- `loop_playlist()` - Set the loop to playlist.
 
 ## Widgets
 
