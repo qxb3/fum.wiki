@@ -2,6 +2,69 @@
 
 Fum's configuration is located in `$HOME/.config/fum.json.` This file defines the layout and behavior of widgets in your Fum application. The configuration is structured in JSON format and supports various customizable properties.
 
+Example config:
+
+```json
+{
+  "players": ["spotify", "lollypop", "org.mpris.MediaPlayer2.mpv"],
+  "use_active_player": false,
+  "align": "center",
+  "direction": "vertical",
+  "flex": "start",
+  "width": 20,
+  "height": 18,
+  "debug": false,
+  "layout": []
+}  
+```
+
+## Properties
+
+### players
+
+List of player names that will be detected by fum. This can be the name or the bus_name of the player. Note that identity is case **insensitive** and bus_name are **not**.
+
+### use_active_player
+
+Whether to use the most likely active player when there it can't find players on the `players` array.
+
+### align
+
+Where in the terminal fum will be positioned in.
+
+Values:
+- `left`
+- `top`
+- `right`
+- `bottom`
+- `center`
+- `top-left`
+- `top-right`
+- `bottom-left`
+- `bottom-right`
+
+Default: `center`
+
+### direction
+
+See [#Direction](#direction). 
+
+### flex
+
+See [#ContainerFlex](#containerflex). 
+
+### width / height
+
+The main width & height of fum.
+
+### debug
+
+Whether to draw lines of each component / widgets. Useful if you are customizing the layout.
+
+### layout
+
+List of widgets.
+
 ## Widget Properties
 
 ### Width & Height
@@ -70,6 +133,8 @@ A container widget that organizes child widgets in a specific direction and layo
   * `flex`: `ContainerFlex` (Optional). Specifies how space is distributed among child widgets. See [#ContainerFlex](#containerflex).
   * `children`: `Widgets[]` (Required). The childrens of the container.
 
+Example:
+
 ```json
 {
   "type": "container",
@@ -94,6 +159,8 @@ Displays music cover art.
   * `width`: `u16` (Optional). Specifies the width of the cover art. See [#Width & Height](#width--height).
   * `height`: `u16` (Optional). Specifies the height of the cover art. See [#Width & Height](#width--height).
 
+Example:
+
 ```json
 {
   "type": "cover-art",
@@ -112,6 +179,8 @@ Displays a text label.
   * `truncate`: `boolean` (Optional). Specifies whether to truncate the text if it exceeds the available space.
     * Default: `true`
 
+Example:
+
 ```json
 {
   "type": "label",
@@ -128,6 +197,8 @@ Displays a text label.
   * `id`: `String` (Optional). A unique identifier for the button, This is used for identifying where the button is in the terminal and if its been clicked. (Automatically generated if not provided.)
   * `action`: `String` (Optional). Specifies an action to perform when the button is clicked. See [#Functions](#functions).
   * `exec`: `String` (Optional). Spawns a shell command to execute when the button is clicked (Note that this will quietly execute and will not notify you if it errors).
+
+Example:
 
 ```json
 {
@@ -147,6 +218,8 @@ Displays a progress bar.
   * `empty`: `String` (Required). The character used to represent the empty portion of the progress bar.
   * `size`: `u16` (Optional). specifies the size of the progress bar. See [#Width & Height](#width--height).
 
+Example:
+
 ```json
 {
   "type": "progress",
@@ -163,9 +236,56 @@ Represents an empty space.
 - Fields:
   * `size`: `u16` (Required). Specifies the size of the empty space.
 
+Example:
+
 ```json
 {
   "type": "empty",
   "size": 1
+}
+```
+
+## Example full config:
+
+```json
+{
+  "players": ["spotify", "lollypop", "org.mpris.MediaPlayer2.mpv"],
+  "use_active_player": false,
+  "debug": false,
+  "width": 20,
+  "height": 18,
+  "layout": [
+    { "type": "cover-art" },
+    {
+      "type": "container",
+      "direction": "vertical",
+      "children": [
+        { "type": "label", "text": "$title", "align": "center" },
+        { "type": "label", "text": "$artists", "align": "center" },
+        { "type": "empty", "size": 1 },
+        {
+          "type": "container",
+          "height": 1,
+          "flex": "space-around",
+          "children": [
+            { "type": "button", "text": "󰒮", "action": "prev()" },
+            { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+            { "type": "button", "text": "󰒭", "action": "next()" }
+          ]
+        },
+        { "type": "empty", "size": 1 },
+        { "type": "progress", "progress": "󰝤", "empty": "󰁱" },
+        {
+          "type": "container",
+          "height": 1,
+          "flex": "space-between",
+          "children": [
+            { "type": "label", "text": "$position", "align": "left" },
+            { "type": "label", "text": "$length", "align": "right" }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ```
