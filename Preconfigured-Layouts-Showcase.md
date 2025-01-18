@@ -1,5 +1,45 @@
 ## [qxb3](https://github.com/qxb3)
 
+<img width="400" height="220" src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_02.png" />
+
+<details>
+  <summary>
+    <h3>Layout Config</h3>
+  </summary>
+
+  ```json
+    "layout": [
+    { "type": "cover-art", "width": 20 },
+    { "type": "empty", "size": 2 },
+    {
+      "type": "container",
+      "direction": "vertical",
+      "children": [
+        { "type": "label", "text": "󰝚 $title" },
+        { "type": "label", "text": "󰠃 $artists" },
+        { "type": "label", "text": "󰓎 get_meta(xesam:autoRating)" },
+        { "type": "label", "text": " get_meta(xesam:discNumber)" },
+        { "type": "container", "children": [] },
+        {
+          "type": "container",
+          "height": 1,
+          "children": [
+            { "type": "button", "text": "󰒮", "action": "prev()" },
+            { "type": "empty", "size": 3 },
+            { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+            { "type": "empty", "size": 3 },
+            { "type": "button", "text": "󰒭", "action": "next()" }
+          ]
+        },
+        { "type": "progress", "progress": "", "empty": "-" }
+      ]
+    }
+  ]
+  ```
+</details>
+
+## [qxb3](https://github.com/qxb3)
+
 <img width="220" height="220" src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_01.png" />
 
 <details>
