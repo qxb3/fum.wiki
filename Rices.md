@@ -92,6 +92,8 @@
   </summary>
 
   ```json
+  "width": 21,
+  "height": 15,
   "direction": "vertical",
   "layout": [
     { "type": "label", "text": "> $title <", "align": "center" },
