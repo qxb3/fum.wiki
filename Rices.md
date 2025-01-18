@@ -81,3 +81,38 @@
   ]
   ```
 </details>
+
+## [qxb3](https://github.com/qxb3)
+
+<img width="281" height="451" src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_03.png" />
+
+<details>
+  <summary>
+    <h3>Layout Config</h3>
+  </summary>
+
+  ```json
+  "direction": "vertical",
+  "layout": [
+    { "type": "label", "text": "> $title <", "align": "center" },
+    { "type": "label", "text": "> $artists <", "align": "center" },
+    { "type": "empty", "size": 1 },
+    { "type": "cover-art" },
+    { "type": "empty", "size": 1 },
+    {
+      "type": "container",
+      "height": 1,
+      "flex": "space-around",
+      "children": [
+        { "type": "button", "text": "󰒝", "action": "shuffle_toggle()" },
+        { "type": "button", "text": "󰒮", "action": "prev()" },
+        { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+        { "type": "button", "text": "󰒭", "action": "next()" },
+        { "type": "button", "text": "󰑐", "action": "loop_track()" }
+      ]
+    },
+    { "type": "empty", "size": 1 },
+    { "type": "progress", "progress": ">", "empty": "<" }
+  ]
+  ```
+</details>
