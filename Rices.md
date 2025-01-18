@@ -8,6 +8,8 @@
   </summary>
 
   ```json
+    "width": 40,
+    "height": 7,
     "layout": [
     { "type": "cover-art", "width": 20 },
     { "type": "empty", "size": 2 },
