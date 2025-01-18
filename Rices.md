@@ -50,6 +50,8 @@
   </summary>
 
   ```json
+  "width": 22,
+  "height": 10,
   "layout": [
     {
       "type": "container",
