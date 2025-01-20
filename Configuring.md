@@ -8,6 +8,12 @@ Example config:
 {
   "players": ["spotify", "lollypop", "org.mpris.MediaPlayer2.mpv"],
   "use_active_player": false,
+  "keybinds": {
+    "esc;q": "quit()",
+    "h": "prev()",
+    "l": "next()",
+    " ": "play_pause()"
+  },
   "align": "center",
   "direction": "vertical",
   "flex": "start",
@@ -27,6 +33,10 @@ List of player names that will be detected by fum. This can be the name or the b
 ### use_active_player
 
 Whether to use the most likely active player when there it can't find players on the `players` array.
+
+### keybinds
+
+See [Keybinds](https://github.com/qxb3/fum/wiki/Keybinds).
 
 ### align
 
@@ -108,6 +118,7 @@ Available variables:
 
 - `$title` - Title of the music.
 - `$artists` - Artists of the music.
+- `$album` - Album name of the music.
 - `$status_icon` - A single ascii icon that represents the status / playback state.
 - `$position` - The current position / progress of the music.
 - `$length` - The total length of the music.
@@ -115,9 +126,9 @@ Available variables:
 Text functions:
 - `get_meta(key: string)` - Get a specific metadata that is not available in the variables above.
 
-### Functions
+### Actions
 
-Available functions:
+Available actions:
 
 - `stop()` - Stops the player.
 - `play()` - Play the music.
@@ -129,8 +140,9 @@ Available functions:
 - `shuffle_toggle()` - Toggles the shuffle on / off.
 - `shuffle_on()` - Turn on the shuffle.
 - `loop_none()` - Set the loop to none.
-- `loop_track()` - Set the loop to track.
 - `loop_playlist()` - Set the loop to playlist.
+- `loop_track()` - Set the loop to track.
+- `loop_cycle()` - Cycle loop: none -> playlist -> track -> none.
 
 ## Widgets
 
