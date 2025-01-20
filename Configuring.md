@@ -130,6 +130,7 @@ Text functions:
 
 Available actions:
 
+- `quit()` - Quits fum.
 - `stop()` - Stops the player.
 - `play()` - Play the music.
 - `pause()` - Pause the music.
