@@ -144,6 +144,8 @@ Available actions:
 - `loop_playlist()` - Set the loop to playlist.
 - `loop_track()` - Set the loop to track.
 - `loop_cycle()` - Cycle loop: none -> playlist -> track -> none.
+- `forward(2500)` - Fast forward the music 2500 **milliseconds**.
+- `backward(2500)` - Step backward the music 2500 **milliseconds**.
 
 ## Widgets
 
