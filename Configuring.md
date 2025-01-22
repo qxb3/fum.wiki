@@ -19,6 +19,8 @@ Example config:
   "flex": "start",
   "width": 20,
   "height": 18,
+  "bg": "reset",
+  "fg": "reset",
   "debug": false,
   "layout": []
 }  
@@ -63,9 +65,13 @@ See [#Direction](#direction).
 
 See [#ContainerFlex](#containerflex). 
 
-### `width / height`
+### `width` / `height`
 
 The main width & height of fum.
+
+### `bg` / `height`
+
+See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
 ### `debug`
 
@@ -111,6 +117,23 @@ Defines how space is distributed among items in a container.
   * `space-around`
   * `space-between`
 - Default: `start`
+
+### Bg & Fg
+
+- Variants:
+  * `reset` - The default color.
+  * `back`
+  * `white`
+  * `green` / `lightgreen`
+  * `yellow` / `lightyellow`
+  * `blue` / `lightblue`
+  * `red` / `lightred`
+  * `magenta` / `lightmagenta`
+  * `cyan` / `lightcyan`
+  * `gray` / `darkgray`
+  * `rgb` - An RGB color. Example: `"fg": {"Rgb": [255, 0, 255]}`
+  * `indexed` - An 8-bit 256 color. Example `{"fg": {"Indexed":10}}`
+- Default both bg, fg: `reset`
 
 ### Text
 
