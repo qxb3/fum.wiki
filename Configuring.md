@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Fum's configuration is located in `$HOME/.config/fum.json.` This file defines the layout and behavior of widgets in your Fum application. The configuration is structured in JSON format and supports various customizable properties.
 
@@ -24,21 +24,21 @@ Example config:
 }  
 ```
 
-## Properties
+# Properties
 
-### players
+### `players`
 
 List of player names that will be detected by fum. This can be the name or the bus_name of the player. Note that identity is case **insensitive** and bus_name are **not**.
 
-### use_active_player
+### `use_active_player`
 
 Whether to use the most likely active player when there it can't find players on the `players` array.
 
-### keybinds
+### `keybinds`
 
 See [Keybinds](https://github.com/qxb3/fum/wiki/Keybinds).
 
-### align
+### `align`
 
 Where in the terminal fum will be positioned in.
 
@@ -55,27 +55,27 @@ Values:
 
 Default: `center`
 
-### direction
+### `direction`
 
 See [#Direction](#direction). 
 
-### flex
+### `flex`
 
 See [#ContainerFlex](#containerflex). 
 
-### width / height
+### `width / height`
 
 The main width & height of fum.
 
-### debug
+### `debug`
 
 Whether to draw lines of each component / widgets. Useful if you are customizing the layout.
 
-### layout
+### `layout`
 
 List of widgets.
 
-## Widget Properties
+# Widget Properties
 
 ### Width & Height
 
@@ -147,7 +147,7 @@ Available actions:
 - `forward(2500)` - Fast forward the music 2500 **milliseconds**.
 - `backward(2500)` - Step backward the music 2500 **milliseconds**.
 
-## Widgets
+# Widgets
 
 ### Container
 
@@ -272,7 +272,7 @@ Example:
 }
 ```
 
-## Example full config:
+# Example full config:
 
 ```json
 {
