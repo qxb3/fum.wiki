@@ -169,6 +169,8 @@ Available actions:
 - `loop_cycle()` - Cycle loop: none -> playlist -> track -> none.
 - `forward(2500)` - Fast forward the music 2500 **milliseconds**.
 - `backward(2500)` - Step backward the music 2500 **milliseconds**.
+- `forward(-1)` - If `-1` used in forward(-1) it will go to the end of the track.
+- `backward(-1)` - If `-1` used in backward(-1) it will go to the start of the track.
 
 # Widgets
 
@@ -181,6 +183,8 @@ A container widget that organizes child widgets in a specific direction and layo
   * `height`: `u16` (Optional). Specifies the height of the container. See [#Width & Height](#width--height).
   * `direction`: `Direction` (Optional). Specifies the layout direction of child widgets. See [#Direction](#direction).
   * `flex`: `ContainerFlex` (Optional). Specifies how space is distributed among child widgets. See [#ContainerFlex](#containerflex).
+  * `bg`: The background color of this container area. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `fg`: The foreground color of the children. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
   * `children`: `Widgets[]` (Required). The childrens of the container.
 
 Example:
@@ -192,6 +196,8 @@ Example:
   "height": 20,
   "direction": "vertical",
   "flex": "start",
+  "bg": "blue",
+  "fg": "black",
   "children": [
     {
       "type": "empty",
@@ -208,6 +214,8 @@ Displays music cover art.
 - Fields:
   * `width`: `u16` (Optional). Specifies the width of the cover art. See [#Width & Height](#width--height).
   * `height`: `u16` (Optional). Specifies the height of the cover art. See [#Width & Height](#width--height).
+  * `bg`: The background color of the cover_art. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `fg`: The foreground color of the cover_art (Does really nothing on this widget). See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
 Example:
 
@@ -215,7 +223,9 @@ Example:
 {
   "type": "cover-art",
   "width": 20,
-  "height": 20
+  "height": 20,
+  "bg": "red",
+  "fg": "#000000"
 }
 ```
 
@@ -228,6 +238,8 @@ Displays a text label.
   * `align`: `LabelAlignment` (Optional). Specifies the alignment of the text. See [#LabelAlignment](#labelalignment).
   * `truncate`: `boolean` (Optional). Specifies whether to truncate the text if it exceeds the available space.
     * Default: `true`
+  * `bg`: The background color of the label. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `fg`: The foreground color of the label. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
 Example:
 
@@ -236,7 +248,9 @@ Example:
   "type": "label",
   "text": "$title",
   "align": "center",
-  "truncate": true
+  "truncate": true,
+  "bg": "black",
+  "fg": "white"
 }
 ```
 
@@ -247,6 +261,8 @@ Example:
   * `id`: `String` (Optional). A unique identifier for the button, This is used for identifying where the button is in the terminal and if its been clicked. (Automatically generated if not provided.)
   * `action`: `String` (Optional). Specifies an action to perform when the button is clicked. See [#Functions](#functions).
   * `exec`: `String` (Optional). Spawns a shell command to execute when the button is clicked (Note that this will quietly execute and will not notify you if it errors).
+  * `bg`: The background color of the button. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `fg`: The foreground color of the button text. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
 Example:
 
@@ -255,7 +271,9 @@ Example:
   "type": "button",
   "text": "$status_icon",
   "action": "play_pause()",
-  "exec": "echo hi"
+  "exec": "echo hi",
+  "bg": "reset",
+  "fg": "magenta"
 }
 ```
 
@@ -264,17 +282,31 @@ Example:
 Displays a progress bar.
 
 - Fields:
-  * `progress`: `String` (Required). The character used to represent the filled portion of the progress bar.
-  * `empty`: `String` (Required). The character used to represent the empty portion of the progress bar.
-  * `size`: `u16` (Optional). specifies the size of the progress bar. See [#Width & Height](#width--height).
+  * `progress`: `ProgressOption` (Required).
+    * `char`: The character used to represent the progress portion of the progress bar.
+    * `bg`: The background color of the progress. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+    * `fg`: The foreground color of the progress. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `empty`: `ProgressOption` (Required).
+    * `char`: The character used to represent the empty portion of the progress bar.
+    * `bg`: The background color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+    * `fg`: The foreground color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `size`: `u16` (Optional). specifies the size (width) of the progress bar. See [#Width & Height](#width--height).
 
 Example:
 
 ```json
 {
   "type": "progress",
-  "progress": "x",
-  "empty": "-",
+  "progress": {
+    "char": "",
+     "fg": "red",
+     "bg": "blue"
+  },
+  "empty": {
+    "char": "-",
+     "fg": "blue",
+     "bg": "red"
+  },
   "size": "10",
 }
 ```
