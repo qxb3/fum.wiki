@@ -21,7 +21,6 @@ Example config:
   "height": 18,
   "bg": "reset",
   "fg": "reset",
-  "debug": false,
   "layout": []
 }  
 ```
@@ -72,10 +71,6 @@ The main width & height of fum.
 ### `bg` / `height`
 
 See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
-
-### `debug`
-
-Whether to draw lines of each component / widgets. Useful if you are customizing the layout.
 
 ### `layout`
 
@@ -326,6 +321,10 @@ Example:
   "size": 1
 }
 ```
+
+# Debugging
+
+The preferred way to debug widgets / areas is by using the `bg` property. You could set a specific container or a widget background color to see their bounding area.
 
 # Example full config:
 
