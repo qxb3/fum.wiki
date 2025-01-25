@@ -8,9 +8,10 @@
   </summary>
 
   ```json
-    "width": 40,
-    "height": 7,
-    "layout": [
+  "width": 40,
+  "height": 7,
+  "direction": "horizontal",
+  "layout": [
     { "type": "cover-art", "width": 20 },
     { "type": "empty", "size": 2 },
     {
@@ -33,9 +34,9 @@
             { "type": "button", "text": "󰒭", "action": "next()" }
           ]
         },
-        { "type": "progress", "progress": "", "empty": "-" }
+        { "type": "progress", "progress": { "char": "" }, "empty": { "char": "-" } }
       ]
-    }
+   }
   ]
   ```
 </details>
