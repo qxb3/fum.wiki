@@ -209,6 +209,12 @@ Displays music cover art.
 - Fields:
   * `width`: `u16` (Optional). Specifies the width of the cover art. See [#Width & Height](#width--height).
   * `height`: `u16` (Optional). Specifies the height of the cover art. See [#Width & Height](#width--height).
+  * `resize`: `CoverArtResize` (Optional). Specifies which resize method to use.
+    * Values:
+      * `fit` - If the width or height is smaller than the area, the image will be resized maintaining proportions.
+      * `crop` - If the width or height is smaller than the area, the image will be cropped.
+      * `scale` - Scale the image.
+    * Default: `scale`
   * `bg`: The background color of the cover_art. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
   * `fg`: The foreground color of the cover_art (Does really nothing on this widget). See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
@@ -219,6 +225,7 @@ Example:
   "type": "cover-art",
   "width": 20,
   "height": 20,
+  "resize": "scale",
   "bg": "red",
   "fg": "#000000"
 }
