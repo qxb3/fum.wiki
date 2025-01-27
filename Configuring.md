@@ -76,100 +76,6 @@ See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
 List of widgets.
 
-# Widget Properties
-
-### Width & Height
-
-`width` and `height` are often optional properties. When not defined, the widget will automatically fill the remaining available space.
-
-### Direction
-
-This property specifies the layout direction of the component.
-
-- Values:
-  * `horizontal`
-  * `vertical`
-- Default: `horizontal`
-
-### LabelAlignment
-
-Specifies the alignment of text within a label.
-
-- Values:
-  * `left`
-  * `center`
-  * `right`
-- Default: `left`
-
-### ContainerFlex
-
-Defines how space is distributed among items in a container.
-
-- Values:
-  * `start`
-  * `center`
-  * `end`
-  * `space-around`
-  * `space-between`
-- Default: `start`
-
-### Bg & Fg
-
-- Variants:
-  * `reset` - The default color.
-  * `back`
-  * `white`
-  * `green` / `lightgreen`
-  * `yellow` / `lightyellow`
-  * `blue` / `lightblue`
-  * `red` / `lightred`
-  * `magenta` / `lightmagenta`
-  * `cyan` / `lightcyan`
-  * `gray` / `darkgray`
-  * `rgb` - An RGB color. Example: `"fg": {"Rgb": [255, 0, 255]}`
-  * `indexed` - An 8-bit 256 color. Example `{"fg": {"Indexed":10}}`
-- Default both bg, fg: `reset`
-
-### Text
-
-Available variables:
-
-- `$title` - Title of the music.
-- `$artists` - Artists of the music.
-- `$album` - Album name of the music.
-- `$status_icon` - A single ascii icon that represents the status / playback state.
-- `$position` - The current position / progress of the music.
-- `$length` - The total length of the music.
-
-Text functions:
-- `get_meta(key: string)` - Get a specific metadata that is not available in the variables above.
-- `var($foo, $length)` - Define a mutable variable, where `$foo` is the variable name & `$length` is the variable value. You can use `toggle()` & `set()` actions to mutate it. See [#Actions](#Actions). For those actions.
-
-### Actions
-
-Available actions:
-
-- `quit()` - Quits fum.
-- `stop()` - Stops the player.
-- `play()` - Play the music.
-- `pause()` - Pause the music.
-- `prev()` - Back the music.
-- `play_pause()` - Play / Pause the music.
-- `next()` - Skips the music.
-- `shuffle_off()` - Turn off the shuffle.
-- `shuffle_toggle()` - Toggles the shuffle on / off.
-- `shuffle_on()` - Turn on the shuffle.
-- `loop_none()` - Set the loop to none.
-- `loop_playlist()` - Set the loop to playlist.
-- `loop_track()` - Set the loop to track.
-- `loop_cycle()` - Cycle loop: none -> playlist -> track -> none.
-- `forward(2500)` - Fast forward the music 2500 **milliseconds**.
-- `backward(2500)` - Step backward the music 2500 **milliseconds**.
-- `forward(-1)` - If `-1` used in forward(-1) it will go to the end of the track.
-- `backward(-1)` - If `-1` used in backward(-1) it will go to the start of the track.
-- `toggle($foo, $length, $remaining-length)` - Toggles the value of a variable, where `$foo` is the name and `$length`, `$remaining-length` is the values that will be toggled.
-- `set($foo, $title)` - Set the value of a variable, where `$foo` is the name and `$title` is the value to set.
-
 # Widgets
 
 ### Container
@@ -331,6 +237,100 @@ Example:
   "size": 1
 }
 ```
+
+# Widget Properties
+
+### Width & Height
+
+`width` and `height` are often optional properties. When not defined, the widget will automatically fill the remaining available space.
+
+### Direction
+
+This property specifies the layout direction of the component.
+
+- Values:
+  * `horizontal`
+  * `vertical`
+- Default: `horizontal`
+
+### LabelAlignment
+
+Specifies the alignment of text within a label.
+
+- Values:
+  * `left`
+  * `center`
+  * `right`
+- Default: `left`
+
+### ContainerFlex
+
+Defines how space is distributed among items in a container.
+
+- Values:
+  * `start`
+  * `center`
+  * `end`
+  * `space-around`
+  * `space-between`
+- Default: `start`
+
+### Bg & Fg
+
+- Variants:
+  * `reset` - The default color.
+  * `back`
+  * `white`
+  * `green` / `lightgreen`
+  * `yellow` / `lightyellow`
+  * `blue` / `lightblue`
+  * `red` / `lightred`
+  * `magenta` / `lightmagenta`
+  * `cyan` / `lightcyan`
+  * `gray` / `darkgray`
+  * `rgb` - An RGB color. Example: `"fg": {"Rgb": [255, 0, 255]}`
+  * `indexed` - An 8-bit 256 color. Example `{"fg": {"Indexed":10}}`
+- Default both bg, fg: `reset`
+
+### Text
+
+Available variables:
+
+- `$title` - Title of the music.
+- `$artists` - Artists of the music.
+- `$album` - Album name of the music.
+- `$status_icon` - A single ascii icon that represents the status / playback state.
+- `$position` - The current position / progress of the music.
+- `$length` - The total length of the music.
+
+Text functions:
+- `get_meta(key: string)` - Get a specific metadata that is not available in the variables above.
+- `var($foo, $length)` - Define a mutable variable, where `$foo` is the variable name & `$length` is the variable value. You can use `toggle()` & `set()` actions to mutate it. See [#Actions](#Actions). For those actions.
+
+### Actions
+
+Available actions:
+
+- `quit()` - Quits fum.
+- `stop()` - Stops the player.
+- `play()` - Play the music.
+- `pause()` - Pause the music.
+- `prev()` - Back the music.
+- `play_pause()` - Play / Pause the music.
+- `next()` - Skips the music.
+- `shuffle_off()` - Turn off the shuffle.
+- `shuffle_toggle()` - Toggles the shuffle on / off.
+- `shuffle_on()` - Turn on the shuffle.
+- `loop_none()` - Set the loop to none.
+- `loop_playlist()` - Set the loop to playlist.
+- `loop_track()` - Set the loop to track.
+- `loop_cycle()` - Cycle loop: none -> playlist -> track -> none.
+- `forward(2500)` - Fast forward the music 2500 **milliseconds**.
+- `backward(2500)` - Step backward the music 2500 **milliseconds**.
+- `forward(-1)` - If `-1` used in forward(-1) it will go to the end of the track.
+- `backward(-1)` - If `-1` used in backward(-1) it will go to the start of the track.
+- `toggle($foo, $length, $remaining-length)` - Toggles the value of a variable, where `$foo` is the name and `$length`, `$remaining-length` is the values that will be toggled.
+- `set($foo, $title)` - Set the value of a variable, where `$foo` is the name and `$title` is the value to set.
 
 # Debugging
 
