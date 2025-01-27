@@ -143,6 +143,7 @@ Available variables:
 
 Text functions:
 - `get_meta(key: string)` - Get a specific metadata that is not available in the variables above.
+- `var($foo, $length)` - Define a mutable variable, where `$foo` is the variable name & `$length` is the variable value. You can use `toggle()` & `set()` actions to mutate it. See [#Actions](#Actions). For those actions.
 
 ### Actions
 
@@ -166,6 +167,8 @@ Available actions:
 - `backward(2500)` - Step backward the music 2500 **milliseconds**.
 - `forward(-1)` - If `-1` used in forward(-1) it will go to the end of the track.
 - `backward(-1)` - If `-1` used in backward(-1) it will go to the start of the track.
+- `toggle($foo, $length, $remaining-length)` - Toggles the value of a variable, where `$foo` is the name and `$length`, `$remaining-length` is the values that will be toggled.
+- `set($foo, $title)` - Set the value of a variable, where `$foo` is the name and `$title` is the value to set.
 
 # Widgets
 
