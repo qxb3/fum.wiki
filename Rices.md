@@ -65,7 +65,7 @@
           "children": [
             { "type": "label", "text": "$title" },
             { "type": "cover-art" },
-            { "type": "progress", "progress": "󰝤", "empty": "󰁱" }
+            { "type": "progress", "progress": { "char": "󰝤" }, "empty": { "char": "󰁱" } }
           ]
         },
         { "type": "empty", "size": 1 },
@@ -119,7 +119,7 @@
       ]
     },
     { "type": "empty", "size": 1 },
-    { "type": "progress", "progress": ">", "empty": "<" }
+    { "type": "progress", "progress": { "char": ">" }, "empty": { "char": "<" } }
   ]
   ```
 </details>
