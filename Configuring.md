@@ -28,19 +28,19 @@ Example config:
 
 # Properties
 
-### `players`
+### `players` (Optional)
 
 List of player names that will be detected by fum. This can be the name or the bus_name of the player. Note that identity is case **insensitive** and bus_name are **not**.
 
-### `use_active_player`
+### `use_active_player` (Optional)
 
 Whether to use the most likely active player when there it can't find players on the `players` array.
 
-### `keybinds`
+### `keybinds` (Optional)
 
 See [Keybinds](https://github.com/qxb3/fum/wiki/Keybinds).
 
-### `align`
+### `align` (Optional)
 
 Where in the terminal fum will be positioned in.
 
@@ -57,27 +57,27 @@ Values:
 
 Default: `center`
 
-### `direction`
+### `direction` (Optional)
 
 See [#Direction](#direction). 
 
-### `flex`
+### `flex` (Optional)
 
 See [#ContainerFlex](#containerflex). 
 
-### `width` / `height`
+### `width` / `height` (Optional)
 
 The main width & height of fum.
 
-### `bg` / `height`
+### `bg` / `height` (Optional)
 
 See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
-### `cover_art_ascii`
+### `cover_art_ascii` (Optional)
 
 The path pointing into an ascii file. This ascii art will be displayed on cover art area when there is no music playing.
 
-### `layout`
+### `layout` (Optional)
 
 List of widgets.
 
