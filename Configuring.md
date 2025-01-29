@@ -21,6 +21,7 @@ Example config:
   "height": 18,
   "bg": "reset",
   "fg": "reset",
+  "cover_art_ascii": "~/.config/fum/ascii.txt",
   "layout": []
 }  
 ```
@@ -71,6 +72,10 @@ The main width & height of fum.
 ### `bg` / `height`
 
 See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+
+### `cover_art_ascii`
+
+The path pointing into an ascii file. This ascii art will be displayed on cover art area when there is no music playing.
 
 ### `layout`
 
