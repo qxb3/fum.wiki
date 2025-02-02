@@ -334,6 +334,9 @@ Available actions:
 - `backward(2500)` - Step backward the music 2500 **milliseconds**.
 - `forward(-1)` - If `-1` used in forward(-1) it will go to the end of the track.
 - `backward(-1)` - If `-1` used in backward(-1) it will go to the start of the track.
+- `volume(+10)` - Increases the volume +10.
+- `volume(-10)` - Decreases the volume -10.
+- `volume(50)` - Sets the volume to 50 (0 - 100).
 - `toggle($foo, $length, $remaining-length)` - Toggles the value of a variable, where `$foo` is the name and `$length`, `$remaining-length` is the values that will be toggled.
 - `set($foo, $title)` - Set the value of a variable, where `$foo` is the name and `$title` is the value to set.
 
