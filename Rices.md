@@ -1,11 +1,18 @@
-## [danielwerg](https://github.com/danielwerg)
+## [danielwerg](https://github.com/danielwerg) - lowfi clone
 
-<img src="https://private-user-images.githubusercontent.com/35052399/408902387-345e8b90-ebd4-4c8b-88fa-bdeae6353631.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mzg1NzY5NjEsIm5iZiI6MTczODU3NjY2MSwicGF0aCI6Ii8zNTA1MjM5OS80MDg5MDIzODctMzQ1ZThiOTAtZWJkNC00YzhiLTg4ZmEtYmRlYWU2MzUzNjMxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAyMDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMjAzVDA5NTc0MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNjZmExNGQxNWI4Mjc5MGExMjRmMDIyNWVhZTQ5Y2NhODhlZTcxNWY5MGZjYzlhNzk1Yjc4NGQ0OWFiM2U0YjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.0UtjN1D9stBUagKv2kq7HO35xiKH8ObHeti6NMfuQYo" />
+<img src="https://private-user-images.githubusercontent.com/35052399/409093938-868143a5-9a84-45c8-acb4-6532b26640f9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mzg1ODQyNTgsIm5iZiI6MTczODU4Mzk1OCwicGF0aCI6Ii8zNTA1MjM5OS80MDkwOTM5MzgtODY4MTQzYTUtOWE4NC00NWM4LWFjYjQtNjUzMmIyNjY0MGY5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAyMDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMjAzVDExNTkxOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgyYjA3NzA5MzkwNDMzZWE5NjE5ZTdjMDM4YTBiOTgwYjZkMGUyYTk1ZGYzOGExODg1ZmVkMjVkOGFiMzRkZTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.m1WoSdv1MUwrFg-qj-Vl7uV3-hs2iuKQiWEXGqEjiQE" />
 
 <details>
   <summary>
     <h3>Layout Config</h3>
   </summary>
+
+    Difference compared to lowfi UI
+
+    * No border around
+    * Instead of playing or paused there is play/pause and next button
+    * toggle-able length/remaining length (had to set width for it, so might not work if tracks is 10 minutes or longer)
+    * missing UI element to display volume change
 
   ```json
   {
