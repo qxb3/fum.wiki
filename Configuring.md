@@ -341,6 +341,7 @@ Available variables:
 - `$status_icon` - A single ascii icon that represents the status / playback state.
 - `$position` - The current position / progress of the music.
 - `$length` - The total length of the music.
+- `$volume` - The current player volume (0 - 100).
 
 Text functions:
 - `get_meta(key: string)` - Get a specific metadata that is not available in the variables above.
