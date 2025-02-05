@@ -223,7 +223,41 @@ Example:
      "fg": "blue",
      "bg": "red"
   },
-  "size": "10",
+  "size": "10"
+}
+```
+
+### Volume
+
+Similar to [#Progress](#Progress) Widget but for Volume.
+
+- Fields:
+  * `volume`: `VolumeOption` (Required).
+    * `char`: The character used to represent the volume portion of the progress bar.
+    * `bg`: The background color of the progress. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+    * `fg`: The foreground color of the progress. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `empty`: `VolumeOption` (Required).
+    * `char`: The character used to represent the empty portion of the progress bar.
+    * `bg`: The background color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+    * `fg`: The foreground color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
+  * `size`: `u16` (Optional). specifies the size (width) of the progress bar. See [#Width & Height](#width--height).
+
+Example:
+
+```json
+{
+  "type": "volume",
+  "volume": {
+    "char": "/",
+     "fg": "red",
+     "bg": "blue"
+  },
+  "empty": {
+    "char": " ",
+     "fg": "blue",
+     "bg": "red"
+  },
+  "size": "10"
 }
 ```
 
