@@ -214,7 +214,7 @@ Example:
 ```json
 {
   "type": "progress",
-  "size": "10",
+  "size": 10,
   "direction": "horizontal"
   "progress": {
     "char": "",
@@ -250,7 +250,7 @@ Example:
 ```json
 {
   "type": "volume",
-  "size": "10",
+  "size": 10,
   "direction": "vertical",
   "volume": {
     "char": "/",
