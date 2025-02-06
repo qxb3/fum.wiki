@@ -342,7 +342,8 @@ Available variables:
 - `$title` - Title of the music.
 - `$artists` - Artists of the music.
 - `$album` - Album name of the music.
-- `$status_icon` - A single ascii icon that represents the status / playback state.
+- `$status-icon` - A single ascii icon that represents the status / playback state.
+- `$status-text` - Similar to `$status-icon` but in text format instead of nerdfonts icon.
 - `$position` - The current position / progress of the music.
 - `$length` - The total length of the music.
 - `$volume` - The current player volume (0 - 100).
