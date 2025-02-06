@@ -198,6 +198,8 @@ Example:
 Displays a progress bar.
 
 - Fields:
+  * `size`: `u16` (Optional). specifies the size (width) of the progress bar. See [#Width & Height](#width--height).
+  * `direction`: `Direction` (Optional). whether to display the progress bar horizontally / vertically. See [#Direction](#Direction).
   * `progress`: `ProgressOption` (Required).
     * `char`: The character used to represent the progress portion of the progress bar.
     * `bg`: The background color of the progress. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
@@ -206,13 +208,14 @@ Displays a progress bar.
     * `char`: The character used to represent the empty portion of the progress bar.
     * `bg`: The background color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
     * `fg`: The foreground color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
-  * `size`: `u16` (Optional). specifies the size (width) of the progress bar. See [#Width & Height](#width--height).
 
 Example:
 
 ```json
 {
   "type": "progress",
+  "size": "10",
+  "direction": "horizontal"
   "progress": {
     "char": "",
      "fg": "red",
@@ -222,8 +225,7 @@ Example:
     "char": "-",
      "fg": "blue",
      "bg": "red"
-  },
-  "size": "10"
+  }
 }
 ```
 
@@ -232,6 +234,8 @@ Example:
 Similar to [#Progress](#Progress) Widget but for Volume.
 
 - Fields:
+  * `size`: `u16` (Optional). specifies the size (width) of the progress bar. See [#Width & Height](#width--height).
+  * `direction`: `Direction` (Optional). whether to display the volume bar horizontally / vertically. See [#Direction](#Direction).
   * `volume`: `VolumeOption` (Required).
     * `char`: The character used to represent the volume portion of the progress bar.
     * `bg`: The background color of the progress. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
@@ -240,13 +244,14 @@ Similar to [#Progress](#Progress) Widget but for Volume.
     * `char`: The character used to represent the empty portion of the progress bar.
     * `bg`: The background color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
     * `fg`: The foreground color of the empty. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
-  * `size`: `u16` (Optional). specifies the size (width) of the progress bar. See [#Width & Height](#width--height).
 
 Example:
 
 ```json
 {
   "type": "volume",
+  "size": "10",
+  "direction": "vertical",
   "volume": {
     "char": "/",
      "fg": "red",
@@ -256,8 +261,7 @@ Example:
     "char": " ",
      "fg": "blue",
      "bg": "red"
-  },
-  "size": "10"
+  }
 }
 ```
 
