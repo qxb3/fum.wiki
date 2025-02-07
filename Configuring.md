@@ -165,6 +165,8 @@ Displays a text label.
   * `align`: `LabelAlignment` (Optional). Specifies the alignment of the text. See [#LabelAlignment](#labelalignment).
   * `truncate`: `boolean` (Optional). Specifies whether to truncate the text if it exceeds the available space.
     * Default: `true`
+  * `bold`: `boolean` (Optional). Makes the label text bold.
+    * Default: `false`
   * `bg`: The background color of the label. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
   * `fg`: The foreground color of the label. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
@@ -176,6 +178,7 @@ Example:
   "text": "$title",
   "align": "center",
   "truncate": true,
+  "bold": false,
   "bg": "black",
   "fg": "white"
 }
@@ -188,6 +191,8 @@ Example:
   * `id`: `String` (Optional). A unique identifier for the button, This is used for identifying where the button is in the terminal and if its been clicked. (Automatically generated if not provided.)
   * `action`: `String` (Optional). Specifies an action to perform when the button is clicked. See [#Functions](#functions).
   * `exec`: `String` (Optional). Spawns a shell command to execute when the button is clicked (Note that this will quietly execute and will not notify you if it errors).
+  * `bold`: `boolean` (Optional). Makes the label text bold.
+    * Default: `false`
   * `bg`: The background color of the button. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
   * `fg`: The foreground color of the button text. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
@@ -199,6 +204,7 @@ Example:
   "text": "$status_icon",
   "action": "play_pause()",
   "exec": "echo hi",
+  "bold": false,
   "bg": "reset",
   "fg": "magenta"
 }
