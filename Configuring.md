@@ -19,6 +19,7 @@ Example config:
   "flex": "start",
   "width": 20,
   "height": 18,
+  "border": false,
   "bg": "reset",
   "fg": "reset",
   "cover_art_ascii": "~/.config/fum/ascii.txt",
@@ -73,6 +74,12 @@ The main width & height of fum.
 
 See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
+### `border` (Optional)
+
+Whether to draw a border around the widget. 
+
+* Default: `false`
+
 ### `cover_art_ascii` (Optional)
 
 The path pointing into an ascii file. This ascii art will be displayed on cover art area when there is no music playing.
@@ -90,6 +97,7 @@ A container widget that organizes child widgets in a specific direction and layo
 - Fields:
   * `width`: `u16` (Optional). Specifies the width of the container. See [#Width & Height](#width--height).
   * `height`: `u16` (Optional). Specifies the height of the container. See [#Width & Height](#width--height).
+  * `border`: `boolean` (Optional). Whether to draw a border around the widget. Default: `false`
   * `direction`: `Direction` (Optional). Specifies the layout direction of child widgets. See [#Direction](#direction).
   * `flex`: `ContainerFlex` (Optional). Specifies how space is distributed among child widgets. See [#ContainerFlex](#containerflex).
   * `bg`: The background color of this container area. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
@@ -103,6 +111,7 @@ Example:
   "type": "container",
   "width": 20,
   "height": 20,
+  "border": false,
   "direction": "vertical",
   "flex": "start",
   "bg": "blue",
@@ -123,6 +132,7 @@ Displays music cover art.
 - Fields:
   * `width`: `u16` (Optional). Specifies the width of the cover art. See [#Width & Height](#width--height).
   * `height`: `u16` (Optional). Specifies the height of the cover art. See [#Width & Height](#width--height).
+  * `border`: `boolean` (Optional). Whether to draw a border around the widget. Default: `false`
   * `resize`: `CoverArtResize` (Optional). Specifies which resize method to use.
     * Values:
       * `fit` - If the width or height is smaller than the area, the image will be resized maintaining proportions.
@@ -139,6 +149,7 @@ Example:
   "type": "cover-art",
   "width": 20,
   "height": 20,
+  "border": false,
   "resize": "scale",
   "bg": "red",
   "fg": "#000000"
