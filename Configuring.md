@@ -7,6 +7,7 @@ Example config:
 {
   "players": ["spotify", "lollypop", "org.mpris.MediaPlayer2.mpv"],
   "use_active_player": false,
+  "fps": 10,
   "keybinds": {
     "esc;q": "quit()",
     "h": "prev()",
