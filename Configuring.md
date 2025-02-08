@@ -425,12 +425,12 @@ The preferred way to debug widgets / areas is by using the `bg` property. You co
           "flex": "space-around",
           "children": [
             { "type": "button", "text": "󰒮", "action": "prev()" },
-            { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+            { "type": "button", "text": "$status-icon", "action": "play_pause()" },
             { "type": "button", "text": "󰒭", "action": "next()" }
           ]
         },
         { "type": "empty", "size": 1 },
-        { "type": "progress", "progress": "󰝤", "empty": "󰁱" },
+        { "type": "progress", "progress": { "char": "󰝤" }, "empty": { "char": "󰁱" } },
         {
           "type": "container",
           "height": 1,
