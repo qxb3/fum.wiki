@@ -42,7 +42,7 @@
                 "children": [
                   {
                     "type": "button",
-                    "text": "$status_icon",
+                    "text": "$status-icon",
                     "action": "play_pause()"
                   },
                   { "type": "empty", "size": 1 },
@@ -129,7 +129,7 @@
             "children": [
               { "type": "button", "text": "󰒮", "action": "prev()" },
               { "type": "empty", "size": 3 },
-              { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+              { "type": "button", "text": "$status-icon", "action": "play_pause()" },
               { "type": "empty", "size": 3 },
               { "type": "button", "text": "󰒭", "action": "next()" }
             ]
@@ -190,7 +190,7 @@
               { "type": "empty", "size": 1 },
               { "type": "button", "text": "󰒮", "action": "prev()" },
               { "type": "empty", "size": 1 },
-              { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+              { "type": "button", "text": "$status-icon", "action": "play_pause()" },
               { "type": "empty", "size": 1 },
               { "type": "button", "text": "󰒭", "action": "next()" }
             ]
@@ -241,7 +241,7 @@
         "children": [
           { "type": "button", "text": "󰒝", "action": "shuffle_toggle()" },
           { "type": "button", "text": "󰒮", "action": "prev()" },
-          { "type": "button", "text": "$status_icon", "action": "play_pause()" },
+          { "type": "button", "text": "$status-icon", "action": "play_pause()" },
           { "type": "button", "text": "󰒭", "action": "next()" },
           { "type": "button", "text": "󰑐", "action": "loop_track()" }
         ]
