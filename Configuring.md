@@ -1,6 +1,6 @@
 # Overview
 
-Fum's configuration is located in `$HOME/.config/fum.jsonc.` This file defines the layout and behavior of widgets in your Fum application. The configuration is structured in jsonc format. Basically a normal json with comment support.
+Fum's configuration is located in `$HOME/.config/fum/config.jsonc` This file defines the layout and behavior of widgets in your Fum application. The configuration is structured in jsonc format. Basically a normal json with comment support.
 Example config:
 
 ```json
