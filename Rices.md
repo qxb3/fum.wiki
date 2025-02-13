@@ -252,3 +252,37 @@
   }
   ```
 </details>
+
+## [qxb3](https://github.com/qxb3)
+
+<img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_04.png" />
+
+<details>
+  <summary>
+    <h3>Layout Config</h3>
+  </summary>
+
+  ```json
+  {
+    "players": ["spotify", "mpv"],
+    "use_active_player": true,
+    "width": 30,
+    "height": 5,
+    "layout": [
+      { "type": "label", "text": "$title", "align": "center", "bold": true },
+      { "type": "label", "text": "$artists", "align": "center" },
+      { "type": "empty", "size": 1 },
+      {
+        "type": "container",
+        "flex": "space-between",
+        "children": [
+          { "type": "button", "text": "prev", "action": "prev()" },
+          { "type": "button", "text": "play/pause", "action": "play_pause()" },
+          { "type": "button", "text": "next", "action": "next()" }
+        ]
+      },
+      { "type": "progress", "progress": { "char": "■", "fg": "white" }, "empty": { "char": "□", "fg": "gray" } }
+    ]
+  }
+  ```
+</details>
