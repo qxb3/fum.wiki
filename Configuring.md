@@ -20,6 +20,7 @@ Example config:
   "width": 20,
   "height": 18,
   "border": false,
+  "padding": [0, 0],
   "bg": "reset",
   "fg": "reset",
   "cover_art_ascii": "~/.config/fum/ascii.txt",
@@ -78,6 +79,10 @@ See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
 
 Whether to draw a border around the widget. 
 
+### `padding` (Optional)
+
+Padding on fum main container.
+
 * Default: `false`
 
 ### `cover_art_ascii` (Optional)
@@ -98,6 +103,7 @@ A container widget that organizes child widgets in a specific direction and layo
   * `width`: `u16` (Optional). Specifies the width of the container. See [#Width & Height](#width--height).
   * `height`: `u16` (Optional). Specifies the height of the container. See [#Width & Height](#width--height).
   * `border`: `boolean` (Optional). Whether to draw a border around the widget. Default: `false`
+  * `padding`: `[u16, u16]` (Optional). Whether to add padding on the container. Default: `[0, 0]`
   * `direction`: `Direction` (Optional). Specifies the layout direction of child widgets. See [#Direction](#direction).
   * `flex`: `ContainerFlex` (Optional). Specifies how space is distributed among child widgets. See [#ContainerFlex](#containerflex).
   * `bg`: The background color of this container area. See [Bg & Fg](https://github.com/qxb3/fum/wiki/Configuring/_edit#bg--fg).
@@ -112,6 +118,7 @@ Example:
   "width": 20,
   "height": 20,
   "border": false,
+  "padding": [0, 0],
   "direction": "vertical",
   "flex": "start",
   "bg": "blue",
