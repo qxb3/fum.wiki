@@ -1,54 +1,61 @@
 ## [danielwerg](https://github.com/danielwerg) - lowfi clone
 
-<img src="https://private-user-images.githubusercontent.com/35052399/409093938-868143a5-9a84-45c8-acb4-6532b26640f9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mzg3OTQyMjQsIm5iZiI6MTczODc5MzkyNCwicGF0aCI6Ii8zNTA1MjM5OS80MDkwOTM5MzgtODY4MTQzYTUtOWE4NC00NWM4LWFjYjQtNjUzMmIyNjY0MGY5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMjA1VDIyMTg0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTFhMmM4NGMzZDdlMDQwYzUzZDMzNDUyY2YzYjQ4YmM1YWMzMDI2MzM0MDg5NTY1ZmRkZjFkYjZiYmUxYWRjMDEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.HMUq7d4SygBk2VeDqnuHE52B_EaMZ8X56BTV0D74w_s" />
+![image](https://github.com/user-attachments/assets/88cef91b-aec2-47ee-8e8a-f3f54bdcbf44)
 
 <details>
   <summary>
     <h3>Layout Config</h3>
   </summary>
 
-    Difference compared to lowfi UI
-
-    * No border around
-    * Instead of playing or paused there is play/pause and next button
-    * toggle-able length/remaining length (had to set width for it, so might not work if tracks is 10 minutes or longer)
-    * missing UI element to display volume change
+<p>Caveats:</p>
+<p>• Difference compared to lowfi UI</p>
+<p>• Volume bar is never show</p>
+<p>• Doesn't quit with ctrl+c</p>
+<p>• Length is formatted without leading zero</p>
 
   ```json
   {
     "players": ["lowfi"],
-    "debug": false,
     "keybinds": {
-      "s": "next()",
-      "p": "play_pause()",
-      "-": "volume(-5)",
-      "+": "volume(+5)",
-      "q": "quit()"
+      "s;S": "next()",
+      "n;N": "next()",
+      "p;P": "play_pause()",
+      "-;_;down": "volume(-5)",
+      "left": "volume(-1)",
+      "+;=;up": "volume(+5)",
+      "right": "volume(+1)",
+      "q;Q": "quit()"
     },
-    "width": 40,
-    "height": 2,
+    "width": 31,
+    "height": 5,
+    "border": true,
+    "padding": [2, 1],
     "layout": [
       {
         "type": "container",
         "direction": "vertical",
         "children": [
-          { "type": "label", "text": "$title" },
           {
             "type": "container",
             "children": [
               {
                 "type": "container",
-                "width": 3,
+                "width": 7,
                 "children": [
                   {
                     "type": "button",
-                    "text": "$status-icon",
+                    "text": "$status-text",
                     "action": "play_pause()"
-                  },
-                  { "type": "empty", "size": 1 },
-                  { "type": "button", "text": "󰒭", "action": "next()" }
+                  }
                 ]
               },
+              { "type": "empty", "size": 1 },
+              { "type": "label", "text": "$title", "bold": true }
+            ]
+          },
+          {
+            "type": "container",
+            "children": [
               { "type": "empty", "size": 1 },
               {
                 "type": "container",
@@ -65,7 +72,7 @@
               { "type": "empty", "size": 1 },
               {
                 "type": "container",
-                "width": 10,
+                "width": 11,
                 "children": [
                   { "type": "button", "text": "$position" },
                   { "type": "button", "text": "/" },
@@ -74,6 +81,84 @@
                     "text": "var($length-style, $length)",
                     "action": "toggle($length-style, $length, $remaining-length)"
                   }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "children": [
+              { "type": "empty", "size": 1 },
+              {
+                "type": "container",
+                "width": 7,
+                "children": [{ "type": "label", "text": "volume:" }]
+              },
+              { "type": "empty", "size": 1 },
+              {
+                "type": "container",
+                "children": [
+                  { "type": "button", "text": "[" },
+                  {
+                    "type": "volume",
+                    "volume": { "char": "/" },
+                    "empty": { "char": " " }
+                  },
+                  { "type": "button", "text": "]" }
+                ]
+              },
+              { "type": "empty", "size": 1 },
+              {
+                "type": "container",
+                "width": 4,
+                "children": [{ "type": "label", "text": "$volume%" }]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "flex": "space-between",
+            "children": [
+              // { "type": "button", "text": "[s]kip", "action": "next()" },
+              // { "type": "button", "text": "[p]ause", "action": "play_pause()" },
+              // { "type": "button", "text": "[q]uit", "action": "quit()" }
+              {
+                "type": "container",
+                "width": 6,
+                "children": [
+                  {
+                    "type": "button",
+                    "text": "[s]",
+                    "action": "next()",
+                    "bold": true
+                  },
+                  { "type": "button", "text": "kip", "action": "next()" }
+                ]
+              },
+              {
+                "type": "container",
+                "width": 7,
+                "children": [
+                  {
+                    "type": "button",
+                    "text": "[p]",
+                    "action": "play_pause()",
+                    "bold": true
+                  },
+                  { "type": "button", "text": "ause", "action": "play_pause()" }
+                ]
+              },
+              {
+                "type": "container",
+                "width": 6,
+                "children": [
+                  {
+                    "type": "button",
+                    "text": "[q]",
+                    "action": "quit()",
+                    "bold": true
+                  },
+                  { "type": "button", "text": "uit", "action": "quit()" }
                 ]
               }
             ]
