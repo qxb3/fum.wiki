@@ -244,12 +244,12 @@
       "left": "backward(2500)",
       "right": "forward(2500)"
     },
-    "width": 40,
-    "height": 7,
+    "width": 43,
+    "height": 8,
     "direction": "horizontal",
     "layout": [
       { "type": "cover-art" },
-      { "type": "empty", "size": 1 },
+      { "type": "empty", "size": 2 },
       {
         "type": "container",
         "direction": "vertical",
