@@ -197,8 +197,8 @@
     "height": 7,
     "direction": "horizontal",
     "layout": [
-      { "type": "cover-art", "width": 20 },
-      { "type": "empty", "size": 2 },
+      { "type": "cover-art" },
+      { "type": "empty", "size": 1 },
       {
         "type": "container",
         "direction": "vertical",
@@ -219,7 +219,16 @@
               { "type": "button", "text": "󰒭", "action": "next()" }
             ]
           },
-          { "type": "progress", "progress": { "char": "" }, "empty": { "char": "-" } }
+          { "type": "progress", "progress": { "char": "" }, "empty": { "char": "-" } },
+          {
+            "type": "container",
+            "flex": "space-between",
+            "height": 1,
+            "children": [
+              { "type": "button", "text": "$position" },
+              { "type": "button", "text": "var($len-style, $length)", "action": "toggle($len-style, $length, $remaining-length)" }
+            ]
+          }
         ]
       }
     ]
