@@ -172,6 +172,57 @@
 
 ## [qxb3](https://github.com/qxb3)
 
+<img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_05.png" />
+
+<details>
+  <summary>
+    <h3>Layout Config</h3>
+  </summary>
+
+  ```json
+  {
+    "players": ["spotify"],
+    "width": 40,
+    "height": 14,
+    "layout": [
+      {
+        "type": "container",
+        "height": 3,
+        "direction": "vertical",
+        "children": [
+          {
+            "type": "label",
+            "text": "==[ $title ]==",
+            "align": "center",
+            "bold": true,
+            "fg": "yellow"
+          },
+          {
+            "type": "progress",
+            "progress": { "char": "=", "fg": "green" },
+            "empty": { "char": "-", "fg": "gray" }
+          }
+        ]
+      },
+      { "type": "empty", "size": 1 },
+      {
+        "type": "container",
+        "children": [
+          { "type": "cover-art" },
+          { "type": "button", "direction": "vertical", "text": "prev", "action": "prev()" },
+          { "type": "empty", "size": 2 },
+          { "type": "button", "direction": "vertical", "text": "$status-text", "action": "play_pause()" },
+          { "type": "empty", "size": 2 },
+          { "type": "button", "direction": "vertical", "text": "next", "action": "next()" }
+        ]
+      }
+    ]
+  }
+  ```
+</details>
+
+## [qxb3](https://github.com/qxb3)
+
 <img width="400" height="220" src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_02.png" />
 
 <details>
@@ -231,6 +282,40 @@
           }
         ]
       }
+    ]
+  }
+  ```
+</details>
+
+## [qxb3](https://github.com/qxb3)
+
+<img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_04.png" />
+
+<details>
+  <summary>
+    <h3>Layout Config</h3>
+  </summary>
+
+  ```json
+  {
+    "players": ["spotify", "mpv"],
+    "use_active_player": true,
+    "width": 30,
+    "height": 5,
+    "layout": [
+      { "type": "label", "text": "$title", "align": "center", "bold": true },
+      { "type": "label", "text": "$artists", "align": "center" },
+      { "type": "empty", "size": 1 },
+      {
+        "type": "container",
+        "flex": "space-between",
+        "children": [
+          { "type": "button", "text": "prev", "action": "prev()" },
+          { "type": "button", "text": "play/pause", "action": "play_pause()" },
+          { "type": "button", "text": "next", "action": "next()" }
+        ]
+      },
+      { "type": "progress", "progress": { "char": "■", "fg": "white" }, "empty": { "char": "□", "fg": "gray" } }
     ]
   }
   ```
@@ -342,91 +427,6 @@
       },
       { "type": "empty", "size": 1 },
       { "type": "progress", "progress": { "char": ">" }, "empty": { "char": "<" } }
-    ]
-  }
-  ```
-</details>
-
-## [qxb3](https://github.com/qxb3)
-
-<img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_04.png" />
-
-<details>
-  <summary>
-    <h3>Layout Config</h3>
-  </summary>
-
-  ```json
-  {
-    "players": ["spotify", "mpv"],
-    "use_active_player": true,
-    "width": 30,
-    "height": 5,
-    "layout": [
-      { "type": "label", "text": "$title", "align": "center", "bold": true },
-      { "type": "label", "text": "$artists", "align": "center" },
-      { "type": "empty", "size": 1 },
-      {
-        "type": "container",
-        "flex": "space-between",
-        "children": [
-          { "type": "button", "text": "prev", "action": "prev()" },
-          { "type": "button", "text": "play/pause", "action": "play_pause()" },
-          { "type": "button", "text": "next", "action": "next()" }
-        ]
-      },
-      { "type": "progress", "progress": { "char": "■", "fg": "white" }, "empty": { "char": "□", "fg": "gray" } }
-    ]
-  }
-  ```
-</details>
-
-## [qxb3](https://github.com/qxb3)
-
-<img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_05.png" />
-
-<details>
-  <summary>
-    <h3>Layout Config</h3>
-  </summary>
-
-  ```json
-  {
-    "players": ["spotify"],
-    "width": 40,
-    "height": 14,
-    "layout": [
-      {
-        "type": "container",
-        "height": 3,
-        "direction": "vertical",
-        "children": [
-          {
-            "type": "label",
-            "text": "==[ $title ]==",
-            "align": "center",
-            "bold": true,
-            "fg": "yellow"
-          },
-          {
-            "type": "progress",
-            "progress": { "char": "=", "fg": "green" },
-            "empty": { "char": "-", "fg": "gray" }
-          }
-        ]
-      },
-      { "type": "empty", "size": 1 },
-      {
-        "type": "container",
-        "children": [
-          { "type": "cover-art" },
-          { "type": "button", "direction": "vertical", "text": "prev", "action": "prev()" },
-          { "type": "empty", "size": 2 },
-          { "type": "button", "direction": "vertical", "text": "$status-text", "action": "play_pause()" },
-          { "type": "empty", "size": 2 },
-          { "type": "button", "direction": "vertical", "text": "next", "action": "next()" }
-        ]
-      }
     ]
   }
   ```
