@@ -346,7 +346,7 @@ Defines how space is distributed among items in a container.
 
 - Variants:
   * `reset` - The default color.
-  * `back`
+  * `black`
   * `white`
   * `green` / `lightgreen`
   * `yellow` / `lightyellow`
