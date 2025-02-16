@@ -172,6 +172,84 @@
 
 ## [qxb3](https://github.com/qxb3)
 
+<img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_06.png" />
+
+<details>
+  <summary>
+    <h3>Layout Config</h3>
+  </summary>
+
+  ```json
+  {
+    "players": ["spotify"],
+    "debug": false,
+    "keybinds": {
+      "esc;q": "quit()",
+      "h": "prev()",
+      "l": "next()",
+      " ": "play_pause()",
+      "-": "volume(-5)",
+      "+": "volume(+5)",
+      "left": "backward(2500)",
+      "right": "forward(2500)"
+    },
+    "width": 33,
+    "height": 16,
+    "direction": "vertical",
+    "layout": [
+      {
+        "type": "container",
+        "width": 33,
+        "height": 11,
+        "children": [
+          { "type": "label", "text": "$title", "direction": "vertical", "fg": "green", "bold": true },
+          { "type": "empty", "size": 2 },
+          { "type": "cover-art" }
+        ]
+      },
+      {
+        "type": "container",
+        "height": 4,
+        "direction": "vertical",
+        "children": [
+          {
+            "type": "container",
+            "children": [
+              { "type": "empty", "size": 3 },
+              { "type": "button", "text": "P: " },
+              { "type": "button", "text": "[" },
+              { "type": "progress", "progress": { "char": "=" }, "empty": { "char": " " } },
+              { "type": "button", "text": "]" }
+            ]
+          },
+          {
+            "type": "container",
+            "children": [
+              { "type": "empty", "size": 3 },
+              { "type": "button", "text": "V: " },
+              { "type": "button", "text": "[" },
+              { "type": "volume", "volume": { "char": "=" }, "empty": { "char": " " } },
+              { "type": "button", "text": "]" }
+            ]
+          },
+          {
+            "type": "container",
+            "children": [
+              { "type": "empty", "size": 3 },
+              { "type": "button", "text": "[󰒮 prev]" },
+              { "type": "button", "text": "[$status-icon play/pause]" },
+              { "type": "button", "text": "[󰒭 next]" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  ```
+</details>
+
+## [qxb3](https://github.com/qxb3)
+
 <img src="https://raw.githubusercontent.com/qxb3/fum/refs/heads/main/repo/preconfig_05.png" />
 
 <details>
