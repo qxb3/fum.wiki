@@ -369,7 +369,11 @@ Available variables:
 - `$status-icon` - A single ascii icon that represents the status / playback state.
 - `$status-text` - Similar to `$status-icon` but in text format instead of nerdfonts icon.
 - `$position` - The current position / progress of the music.
+- `$position-ext` - Same as `$position` but prepended `0` at the start.
 - `$length` - The total length of the music.
+- `$length-ext` - Same as `$length` but prepended `0` at the start.
+- `$remaining-length` - The remaining length of the music.
+- `$remaining-length-ext` - Same as `$remaining-length` but prepended `0` at the start.
 - `$volume` - The current player volume (0 - 100).
 
 Text functions:
